@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reelix: Movies and TV shows</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <a href="#" class="logo" data-view="home">REELIX</a>
+    <nav>
+      <button class="nav-link active" data-view="home">Home</button>
+      <button class="nav-link" data-view="tv">TV Shows</button>
+      <button class="nav-link" data-view="movie">Movies</button>
+      <button class="nav-link" data-view="list">My List</button>
+    </nav>
+    <input type="search" id="search" placeholder="🔍 Titles, genres" aria-label="Search">
+    <div class="profile">
+      <button id="avatar" aria-label="Profile menu">🙂</button>
+      <div id="profileMenu" hidden>
+        <button id="clearList">Clear My List</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1 id="heroTitle"></h1>
+        <p class="meta" id="heroMeta"></p>
+        <p id="heroDesc"></p>
+        <button class="btn primary" id="heroPlay">▶ Play</button>
+        <button class="btn" id="heroInfo">ⓘ More Info</button>
+      </div>
+    </section>
+
+    <div class="filters" id="filters" aria-label="Filter by genre"></div>
+    <div id="rows"></div>
+  </main>
+
+  <dialog id="modal">
+    <button class="close" id="closeModal" aria-label="Close">✕</button>
+    <video id="trailer" controls playsinline></video>
+    <div class="modal-body">
+      <h2 id="modalTitle"></h2>
+      <p class="meta" id="modalMeta"></p>
+      <p id="modalDesc"></p>
+      <button class="btn" id="modalList"></button>
+    </div>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <footer>Reelix is a learning project. Images and trailers are placeholders.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
